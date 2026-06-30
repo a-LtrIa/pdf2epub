@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# macOS
+.DS_Store
+.DS_Store?
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Trae IDE agent skills
+.agents/
+
+# Generated output files
+*.epub
+output/
+
+# Test PDFs (large files, download separately)
+test/*.pdf
+
+# OS temp files
+Thumbs.db

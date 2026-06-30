@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "pdf2epub"
+version = "0.1.0"
+description = "Convert PDF ebooks to EPUB format using MinerU"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "pdf2epub contributors"},
+]
+
+keywords = ["pdf", "epub", "ebook", "converter", "mineru"]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Graphics :: Graphics Conversion",
+    "Topic :: Text Processing :: General",
+]
+
+dependencies = []
+
+[project.optional-dependencies]
+mineru = ["magic-pdf[full]>=0.9"]
+dev = ["pytest>=7", "pytest-cov>=4"]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/pdf2epub"
+Repository = "https://github.com/yourusername/pdf2epub"
+
+[project.scripts]
+pdf2epub = "pdf2epub.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["pdf2epub*"]
