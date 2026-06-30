@@ -37,7 +37,7 @@ pip install pdf2epub
 Or clone and install from source:
 
 ```bash
-git clone https://github.com/yourusername/pdf2epub.git
+git clone https://github.com/a-LtrIa/pdf2epub.git
 cd pdf2epub
 pip install -e .
 pip install magic-pdf[full]
